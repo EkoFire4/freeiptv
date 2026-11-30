@@ -1,12 +1,12 @@
 #EXTM3U
 #EXT-X-VERSION:3
-#EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=2208762,BANDWIDTH=5308751,FRAME-RATE=25,RESOLUTION=1920x1080,CODECS="avc1.4d4028,mp4a.40.2",CLOSED-CAPTIONS=NONE
-https://guxaykcuao.erbvr.com/royanews/royanewspublish/royanews_source/hdntl=exp=1796101288~acl=%2froyanewslive%2froyanews.smil%2f*~data=hdntl~hmac=5dd895973446396812d0cd9a53ec3b87fed06483cf5e2636f58ad14c2dbb807d/chunks.m3u8
-#EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=938180,BANDWIDTH=3089480,FRAME-RATE=25,RESOLUTION=1280x720,CODECS="avc1.4d401f,mp4a.40.2",CLOSED-CAPTIONS=NONE
-https://guxaykcuao.erbvr.com/royanews/royanewspublish/royanews_720p/hdntl=exp=1796101288~acl=%2froyanewslive%2froyanews.smil%2f*~data=hdntl~hmac=5dd895973446396812d0cd9a53ec3b87fed06483cf5e2636f58ad14c2dbb807d/chunks.m3u8
-#EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=666188,BANDWIDTH=1839698,FRAME-RATE=25,RESOLUTION=854x480,CODECS="avc1.4d401e,mp4a.40.2",CLOSED-CAPTIONS=NONE
-https://guxaykcuao.erbvr.com/royanews/royanewspublish/royanews_480p/hdntl=exp=1796101288~acl=%2froyanewslive%2froyanews.smil%2f*~data=hdntl~hmac=5dd895973446396812d0cd9a53ec3b87fed06483cf5e2636f58ad14c2dbb807d/chunks.m3u8
-#EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=594213,BANDWIDTH=1580967,FRAME-RATE=25,RESOLUTION=640x360,CODECS="avc1.42c01e,mp4a.40.2",CLOSED-CAPTIONS=NONE
-https://guxaykcuao.erbvr.com/royanews/royanewspublish/royanews_360p/hdntl=exp=1796101288~acl=%2froyanewslive%2froyanews.smil%2f*~data=hdntl~hmac=5dd895973446396812d0cd9a53ec3b87fed06483cf5e2636f58ad14c2dbb807d/chunks.m3u8
+#EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=2174343,BANDWIDTH=3327850,FRAME-RATE=25,RESOLUTION=1920x1080,CODECS="avc1.4d4028,mp4a.40.2",CLOSED-CAPTIONS=NONE
+https://guxaykcuao.erbvr.com/royanews/royanewspublish/royanews_source/hdntl=exp=1796165951~acl=%2froyanewslive%2froyanews.smil%2f*~data=hdntl~hmac=1fa50c3402e0ed5ab2363f407628ae0d7a8bff6a30fff40b0d6597a39849f512/chunks.m3u8
+#EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=1009548,BANDWIDTH=1677210,FRAME-RATE=25,RESOLUTION=1280x720,CODECS="avc1.4d401f,mp4a.40.2",CLOSED-CAPTIONS=NONE
+https://guxaykcuao.erbvr.com/royanews/royanewspublish/royanews_720p/hdntl=exp=1796165951~acl=%2froyanewslive%2froyanews.smil%2f*~data=hdntl~hmac=1fa50c3402e0ed5ab2363f407628ae0d7a8bff6a30fff40b0d6597a39849f512/chunks.m3u8
+#EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=654508,BANDWIDTH=1010186,FRAME-RATE=25,RESOLUTION=854x480,CODECS="avc1.4d401e,mp4a.40.2",CLOSED-CAPTIONS=NONE
+https://guxaykcuao.erbvr.com/royanews/royanewspublish/royanews_480p/hdntl=exp=1796165951~acl=%2froyanewslive%2froyanews.smil%2f*~data=hdntl~hmac=1fa50c3402e0ed5ab2363f407628ae0d7a8bff6a30fff40b0d6597a39849f512/chunks.m3u8
+#EXT-X-STREAM-INF:AVERAGE-BANDWIDTH=572980,BANDWIDTH=866053,FRAME-RATE=25,RESOLUTION=640x360,CODECS="avc1.42c01e,mp4a.40.2",CLOSED-CAPTIONS=NONE
+https://guxaykcuao.erbvr.com/royanews/royanewspublish/royanews_360p/hdntl=exp=1796165951~acl=%2froyanewslive%2froyanews.smil%2f*~data=hdntl~hmac=1fa50c3402e0ed5ab2363f407628ae0d7a8bff6a30fff40b0d6597a39849f512/chunks.m3u8
 
 
