@@ -2,5 +2,5 @@
 #EXT-X-VERSION:4
 #EXT-X-INDEPENDENT-SEGMENTS
 #EXT-X-STREAM-INF:BANDWIDTH=4056800,AVERAGE-BANDWIDTH=2741200,CODECS="avc1.640020,mp4a.40.2",RESOLUTION=1024x576,FRAME-RATE=50.000,AUDIO="program_audio_0"
-https://sdt-l3-04-200.tvp.pl/token/video/live/51696824/20261130/819553903/Oj_T0tdUvOKROcGWyLhZhZ4SS91YD4cJGe588oQ2pBcXhcfS8EGCQNA_YvIJj2NdVKfzlYWMqBkYJH7wkNFbUzTC1gFP5iozGxq-YJo2ev-0NLNpomppQ9wHqfE3YrmJkl9bt6kBn8xDYMvHIlv6cYlfeJMif8ylmud6OBXkglw/master_v2.m3u8
-#EXT-X-MEDIA:TYPE=AUDIO,LANGUAGE="pol",NAME="Polski",AUTOSELECT=YES,DEFAULT=YES,CHANNELS="2",GROUP-ID="program_audio_0",URI="https://sdt-l3-04-200.tvp.pl/token/video/live/51696824/20261130/819553903/Oj_T0tdUvOKROcGWyLhZhZ4SS91YD4cJGe588oQ2pBcXhcfS8EGCQNA_YvIJj2NdVKfzlYWMqBkYJH7wkNFbUzTC1gFP5iozGxq-YJo2ev-0NLNpomppQ9wHqfE3YrmJkl9bt6kBn8xDYMvHIlv6cYlfeJMif8ylmud6OBXkglw/master_a1.m3u8"
+https://ec01-waw3.v4.cache.orange.pl/tvp/live/_OZV4t5zXJ8ohaeAmadd7A/1796123573/video/live/live251/catchup/T4D/master_v2.m3u8
+#EXT-X-MEDIA:TYPE=AUDIO,LANGUAGE="pol",NAME="Polski",AUTOSELECT=YES,DEFAULT=YES,CHANNELS="2",GROUP-ID="program_audio_0",URI="https://ec01-waw3.v4.cache.orange.pl/tvp/live/_OZV4t5zXJ8ohaeAmadd7A/1796123573/video/live/live251/catchup/T4D/master_a1.m3u8"
