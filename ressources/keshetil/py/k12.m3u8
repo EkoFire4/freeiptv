@@ -2,6 +2,6 @@
 #EXT-X-VERSION:3
 #EXT-X-INDEPENDENT-SEGMENTS
 #EXT-X-STREAM-INF:BANDWIDTH=2622400,AVERAGE-BANDWIDTH=2525600,CODECS="avc1.4d4028,mp4a.40.2",RESOLUTION=1280x720,FRAME-RATE=25.000
-https://mako-streaming.akamaized.net/direct/hls/live/2033791/k12/hdntl=exp=1796607397~acl=%2f*~data=hdntl~hmac=a540a4bba1a5744653f4fb0e52651c7de5528e983068c6e250490b5f6a679f85/index_2200.m3u8
+https://mako-streaming.akamaized.net/direct/hls/live/2033791/k12/hdntl=exp=1796694557~acl=%2f*~data=hdntl~hmac=d51f09b3361403c01a7b9abcf80d0f3fad62706af070c0bed3fb0c3ac20f2555/index_2200.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=4681600,AVERAGE-BANDWIDTH=4505600,CODECS="avc1.64002a,mp4a.40.2",RESOLUTION=1920x1080,FRAME-RATE=50.000
-https://mako-streaming.akamaized.net/direct/hls/live/2033791/k12/hdntl=exp=1796607398~acl=%2f*~data=hdntl~hmac=4c503a13363297da66f354cbb55d843625c7fdd7f53fa1d20957db0a0b7eca97/index_4000.m3u8
+https://mako-streaming.akamaized.net/direct/hls/live/2033791/k12/hdntl=exp=1796694558~acl=%2f*~data=hdntl~hmac=95ac194b03e3af0f816597f8ea973cbeebfb3d71bfeed9aec34603ead86ae4b0/index_4000.m3u8
