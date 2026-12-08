@@ -2,6 +2,6 @@
 #EXT-X-VERSION:3
 #EXT-X-INDEPENDENT-SEGMENTS
 #EXT-X-STREAM-INF:BANDWIDTH=2622400,AVERAGE-BANDWIDTH=2525600,CODECS="avc1.4d4028,mp4a.40.2",RESOLUTION=1280x720,FRAME-RATE=25.000
-https://mako-streaming.akamaized.net/free/hls/live/2111419/savri//hdntl=exp=1796694557~acl=%2f*~data=hdntl~hmac=d51f09b3361403c01a7b9abcf80d0f3fad62706af070c0bed3fb0c3ac20f2555/video_7201280_p_1.m3u8
+https://mako-streaming.akamaized.net/free/hls/live/2111419/savri//hdntl=exp=1796798573~acl=%2f*~data=hdntl~hmac=27d1f46b05b6874ce81045295e91e489dd66daa765ae3c5909bf620a732fa47a/video_7201280_p_1.m3u8
 #EXT-X-STREAM-INF:BANDWIDTH=4681600,AVERAGE-BANDWIDTH=4505600,CODECS="avc1.64002a,mp4a.40.2",RESOLUTION=1920x1080,FRAME-RATE=50.000
-https://mako-streaming.akamaized.net/free/hls/live/2111419/savri//hdntl=exp=1796694558~acl=%2f*~data=hdntl~hmac=95ac194b03e3af0f816597f8ea973cbeebfb3d71bfeed9aec34603ead86ae4b0/index_4000.m3u8
+https://mako-streaming.akamaized.net/free/hls/live/2111419/savri//hdntl=exp=1796798574~acl=%2f*~data=hdntl~hmac=1df5a23e2ca3e8c52cac217ca00b24ec6b0ad86255a6110771ad838bcc64688a/index_4000.m3u8
